@@ -57,4 +57,7 @@ Open `http://localhost:8501` in your browser. *(On the first run, `distilgpt2` d
 Deploy directly on [Streamlit Community Cloud](https://share.streamlit.io/) by selecting:
 - **Repository:** `MOUNIKAMYLAPILLI/ContextShift`
 - **Branch:** `main`
-- **Main file path:** `app.py`
+- **Main file path:** `app.py`## Demo Video
+[Watch ContextShift Demo Video]
+https://drive.google.com/file/d/12U5K_irybIokkGMLaOR28EYppBufi1jq/view?usp=drivesdk
+
